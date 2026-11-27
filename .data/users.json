@@ -1,0 +1,16 @@
+[
+  {
+    "id": "72450f69-ce6d-49ae-88c3-b9c174385b2e",
+    "name": "Test User",
+    "email": "test@example.com",
+    "passwordHash": "d83b3464b6cafa104314a0a177c6124b:54c01823f27d2dbf7f6d7ce6c7806f2c015bc0d0721e7b25947660e12e937e4b01ba7610b51426ed7a6125c664a57fb04603d194727c0213b166834765baa0e4",
+    "createdAt": "2026-11-25T09:27:01.235Z"
+  },
+  {
+    "id": "fd5b2124-b18b-4c42-ae62-d63d0889df2c",
+    "name": "Test User",
+    "email": "test2@example.com",
+    "passwordHash": "0e76384d0bb37d976dc8d7406cf4f32e:6a79383c072bdcf3e1605c0dfb324a6fc34680a5af8bc8b3866e83f3c80c827fe54771c3bdd76f995c96241e339d1f140bb17f69ae87c6fe45d15dd0098c6039",
+    "createdAt": "2026-11-25T10:32:39.038Z"
+  }
+]
